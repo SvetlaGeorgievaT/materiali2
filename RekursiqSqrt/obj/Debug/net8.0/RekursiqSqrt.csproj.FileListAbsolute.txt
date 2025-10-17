@@ -1,0 +1,14 @@
+C:\Users\svgeo\source\repos\12d24#25\RekursiqSqrt\bin\Debug\net8.0\RekursiqSqrt.exe
+C:\Users\svgeo\source\repos\12d24#25\RekursiqSqrt\bin\Debug\net8.0\RekursiqSqrt.deps.json
+C:\Users\svgeo\source\repos\12d24#25\RekursiqSqrt\bin\Debug\net8.0\RekursiqSqrt.runtimeconfig.json
+C:\Users\svgeo\source\repos\12d24#25\RekursiqSqrt\bin\Debug\net8.0\RekursiqSqrt.dll
+C:\Users\svgeo\source\repos\12d24#25\RekursiqSqrt\bin\Debug\net8.0\RekursiqSqrt.pdb
+C:\Users\svgeo\source\repos\12d24#25\RekursiqSqrt\obj\Debug\net8.0\RekursiqSqrt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\svgeo\source\repos\12d24#25\RekursiqSqrt\obj\Debug\net8.0\RekursiqSqrt.AssemblyInfoInputs.cache
+C:\Users\svgeo\source\repos\12d24#25\RekursiqSqrt\obj\Debug\net8.0\RekursiqSqrt.AssemblyInfo.cs
+C:\Users\svgeo\source\repos\12d24#25\RekursiqSqrt\obj\Debug\net8.0\RekursiqSqrt.csproj.CoreCompileInputs.cache
+C:\Users\svgeo\source\repos\12d24#25\RekursiqSqrt\obj\Debug\net8.0\RekursiqSqrt.dll
+C:\Users\svgeo\source\repos\12d24#25\RekursiqSqrt\obj\Debug\net8.0\refint\RekursiqSqrt.dll
+C:\Users\svgeo\source\repos\12d24#25\RekursiqSqrt\obj\Debug\net8.0\RekursiqSqrt.pdb
+C:\Users\svgeo\source\repos\12d24#25\RekursiqSqrt\obj\Debug\net8.0\RekursiqSqrt.genruntimeconfig.cache
+C:\Users\svgeo\source\repos\12d24#25\RekursiqSqrt\obj\Debug\net8.0\ref\RekursiqSqrt.dll
