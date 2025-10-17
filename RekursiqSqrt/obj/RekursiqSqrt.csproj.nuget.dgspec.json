@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\svgeo\\source\\repos\\12d24#25\\RekursiqSqrt\\RekursiqSqrt.csproj": {}
+    "C:\\Users\\svgeo\\Desktop\\materiali2\\RekursiqSqrt\\RekursiqSqrt.csproj": {}
   },
   "projects": {
-    "C:\\Users\\svgeo\\source\\repos\\12d24#25\\RekursiqSqrt\\RekursiqSqrt.csproj": {
+    "C:\\Users\\svgeo\\Desktop\\materiali2\\RekursiqSqrt\\RekursiqSqrt.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\svgeo\\source\\repos\\12d24#25\\RekursiqSqrt\\RekursiqSqrt.csproj",
+        "projectUniqueName": "C:\\Users\\svgeo\\Desktop\\materiali2\\RekursiqSqrt\\RekursiqSqrt.csproj",
         "projectName": "RekursiqSqrt",
-        "projectPath": "C:\\Users\\svgeo\\source\\repos\\12d24#25\\RekursiqSqrt\\RekursiqSqrt.csproj",
+        "projectPath": "C:\\Users\\svgeo\\Desktop\\materiali2\\RekursiqSqrt\\RekursiqSqrt.csproj",
         "packagesPath": "C:\\Users\\svgeo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\svgeo\\source\\repos\\12d24#25\\RekursiqSqrt\\obj\\",
+        "outputPath": "C:\\Users\\svgeo\\Desktop\\materiali2\\RekursiqSqrt\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

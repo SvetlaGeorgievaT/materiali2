@@ -20,6 +20,8 @@
                 Console.Write("n=");
                 int n = int.Parse(Console.ReadLine());
                 Console.WriteLine($"sum={SumStep(x, n)}");
+                int k=int.Parse(Console.ReadLine());
+                Console.WriteLine($"sum={SumStep(x, k)}");
             }
         }
     }

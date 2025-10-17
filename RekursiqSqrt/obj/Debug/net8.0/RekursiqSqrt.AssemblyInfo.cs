@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RekursiqSqrt")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+99e22a4ea5eff62d28f26f0d142207a286fd794c")]
 [assembly: System.Reflection.AssemblyProductAttribute("RekursiqSqrt")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RekursiqSqrt")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
